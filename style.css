@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+}
+
+.pantalla {
+    background: linear-gradient(180deg, #aaa, #fff);
+    height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr;
+}
+
+.menu {
+    padding: 5px 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.menu-item {
+    padding: 5px;
+}
+
+#canvas {
+    width: 90%;
+    height: 90%;
+    background: linear-gradient(90deg,
+            white,
+            #ddccdd);
+    overflow: hidden;
+    position: relative;
+    margin: 20px auto;
+}
+
+button {
+    padding: 10px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #4c77af;
+    color: white;
+    cursor: pointer;
+}
